@@ -1,0 +1,3 @@
+export const DEFAULT_ALERT_RADIUS_METER = 120;
+export const DEFAULT_DWELL_SECONDS = 60;
+export const DEFAULT_COOLDOWN_MINUTES = 30;
